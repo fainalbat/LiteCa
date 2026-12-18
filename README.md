@@ -3,7 +3,7 @@ SPDX-FileCopyrightText: 2026 Mian-Heng Shan
 SPDX-License-Identifier: Apache-2.0
 -->
 
-<h1 align="center">LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</h1>
+<h1 align="center">[ICLR 2027] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</h1>
 
 <p align="center">
   <a href="https://samynhn.github.io/">Mian-Heng Shan</a>·
@@ -20,6 +20,9 @@ SPDX-License-Identifier: Apache-2.0
 </p>
 
 <p align="center">
+  <a href="https://samynhn.github.io/LiteCa/">
+    <img src="https://img.shields.io/badge/Project-Page-2563EB" alt="Project Page">
+  </a>
   <a href="https://huggingface.co/papers/2612.06318">
     <img src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E" alt="Hugging Face Papers">
   </a>
@@ -38,6 +41,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ## 🔥 Latest News
 
+- **2026-12-17** LiteCa has been accepted to ICLR 2027! 🎉
 - **2026-12-03** Released the LiteCa source code.
 - **2026-09** Submitted the LiteCa paper for review.
 - **2026-08-13** LiteCa supports MiniMax-H3.
@@ -210,13 +214,13 @@ See [NOTICE](NOTICE) for copyright and attribution.
 If you find LiteCa is useful in your research or applications, please consider giving us a star ⭐ and citing it by the following BibTeX entry.
 
 ```bibtex
-@misc{liteca2026,
+@inproceedings{liteca2027,
   title     = {LiteCa: Memory-Efficient Feature Caching
                for Diffusion Acceleration},
   author    = {Mian-Heng Shan and Cheng-De Fan and Cheng-Yu Yang
                and Cheng-Kuan Lin and Yu-Chee Tseng and Yu-Lun Liu},
-  note      = {Under review},
-  year      = {2026},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
   url       = {https://arxiv.org/abs/2612.06318}
 }
 ```

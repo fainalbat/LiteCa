@@ -12,7 +12,7 @@ authors:
     family-names: Shan
     website: "https://samynhn.github.io/"
 preferred-citation:
-  type: unpublished
+  type: conference-paper
   title: "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration"
   authors:
     - given-names: Mian-Heng
@@ -27,6 +27,9 @@ preferred-citation:
       family-names: Tseng
     - given-names: Yu-Lun
       family-names: Liu
-  year: 2026
-  notes: "Under review"
+  collection-title: "International Conference on Learning Representations"
+  conference:
+    name: "International Conference on Learning Representations (ICLR 2027)"
+  year: 2027
+  notes: "Accepted to ICLR 2027."
   url: "https://arxiv.org/abs/2612.06318"
